@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+  align-items: center;
+}
+
+.company-name {
+  color: rgb(10, 102, 194);
+}
+
+span {
+  background-color: rgb(10, 102, 194);
+  color: white;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.author {
+  font-size: 17px;
+}
+
+.main {
+  width: 550px;
+}
+
+.question {
+  margin-bottom: 0;
+}
+
+.r-c {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.request {
+  width: 320px;
+  margin-top: 0;
+}
+
+.f-n {
+  margin-bottom: 4px;
+}
+
+.role {
+  width: 70%;
+  margin-top: 0;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border-radius: 8px;
+  border-color: rgb(209, 193, 193);
+  border-style: solid;
+  border-width: 1px;
+  align-items: center;
+  height: 320px;
+}
+
+.pp-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.profile-picture {
+  height: 90px;
+  width: 90px;
+  border-radius: 45px;
+  margin-bottom: 0;
+}
+
+.occupation {
+  margin-bottom: 30px;
+}
+
+.name {
+  margin-top: 2px;
+  margin-bottom: 0;
+}
+
+.friend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.friends {
+  display: flex;
+  align-items: center;
+}
+
+.connect-icon {
+  height: 18px;
+  margin-right: 5px;
+}
+
+.mutual {
+  font-size: 12px;
+  color: rgb(121, 111, 111);
+}
+
+
+.connect1 {
+  background-color: rgb(10, 102, 194);
+  color: white;
+  border: none;
+  border-radius: 40px;
+  padding: 10px 110px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.find {
+  font-weight: 600;
+  font-size: 19px;
+  letter-spacing: 0.5px;
+  margin-top: 30px;
+  margin-bottom: 7px;
+}
+
+.connect2 {
+  background-color: white;
+  color: rgb(10, 102, 194);
+  border-color: rgb(10, 102, 194);
+  border-style: solid;
+  border-radius: 40px;
+  padding: 10px 30px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.All-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10px;
+  row-gap: 10px;
+}
